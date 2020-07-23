@@ -1,7 +1,7 @@
 欢迎来到ARIA程序设计语言的Wiki！
 
 [English](Home) /
-[日本語](README.jp) /
+[日本語](Home(日本語)) /
 中文
 
 **ARIA语言**是基于由**霜月遥**和**日山尚**创作的**Tindharia系列**中登场的人造语言**ARIA语**的编程语言。
