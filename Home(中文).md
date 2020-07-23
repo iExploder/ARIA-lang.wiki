@@ -31,7 +31,7 @@ LEE ARY "FEL ARS TINDHARIA.".
 
 ## 语法
 
-请参见[PAGE ARIA TIRA(ARIA之理)](aria_tira)。
+请参见[PAGE ARIA TIRA(ARIA之理，英语)](ARIA TIRA(Syntax of ARIA lang))。
 
 ## 词汇（准备中）
 
