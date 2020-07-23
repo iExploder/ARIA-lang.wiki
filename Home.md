@@ -1,8 +1,8 @@
 Welcome to the ARIA-lang wiki!
 
 English /
-[日本語](README.jp) /
-[中文](README.cn)
+[日本語](Home(日本語)) /
+[中文](Home(中文))
 
 A programming language inspired by an artificial language ARIA(アリア語), appeared in song series Tindharia(pronounces "tin-dah-ria") by Haruka Shimotsuki and Nao Hiyama.
 
