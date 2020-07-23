@@ -1,5 +1,9 @@
 Welcome to the ARIA-lang wiki!
 
+[English](README) /
+[日本語](README.jp) /
+[中文](README.cn)
+
 A programming language inspired by an artificial language ARIA(アリア語), appeared in song series Tindharia(pronounces "tin-dah-ria") by Haruka Shimotsuki and Nao Hiyama.
 
 **~ FEL SHIRY LA WEL FERY ARIA, SYUA FEL FEARY WEL. ~**
@@ -35,15 +39,15 @@ Notice:
 
 ## Syntax
 
-See [PAGE ARIA TIRA](aria_tira.md).
+See [PAGE ARIA TIRA](aria_tira).
 
 ## Vocabulary (In progress)
 
-See [PAGE Vocabulary](vocabulary.md).
+See [PAGE Vocabulary](vocabulary).
 
 ## How to build
 
-See [PAGE Build](build.md).
+See [PAGE Build](build).
 
 ## Roadmap
 
