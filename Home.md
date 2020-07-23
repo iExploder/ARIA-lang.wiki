@@ -1,6 +1,6 @@
 Welcome to the ARIA-lang wiki!
 
-[English](README) /
+English /
 [日本語](README.jp) /
 [中文](README.cn)
 
