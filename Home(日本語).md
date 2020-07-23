@@ -30,7 +30,7 @@ LEE ARY "FEL ARS TINDHARIA.".
 
 ## 文法
 
-ページ「[ARIA TIRA(ARIAの理)]("ARIA TIRA(ARIAの理)")」をご参照ください。
+ページ「[ARIA TIRA(ARIAの理)](ARIA-TIRA(ARIAの理))」をご参照ください。
 
 ## 語彙 (準備中)
 
