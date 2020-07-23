@@ -39,7 +39,7 @@ Notice:
 
 ## Syntax
 
-See [PAGE ARIA TIRA](ARIA TIRA(Syntax of ARIA lang)).
+See [PAGE ARIA TIRA](ARIA-TIRA(Syntax-of-ARIA-lang)).
 
 ## Vocabulary (In progress)
 
